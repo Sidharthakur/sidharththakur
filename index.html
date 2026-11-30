@@ -1,0 +1,924 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Sidharth Kumar Thakur — MBA candidate specialising in Finance and Business Analytics. Certified in EY AI and LinkedIn Learning Finance & Data Analytics.">
+<meta name="keywords" content="Sidharth Kumar Thakur, MBA Finance, Business Analytics, Financial Analysis, Corporate Finance, ESG, Power BI, Microsoft Excel, Data Analytics, Prompt Engineering, Agentic AI">
+<title>Sidharth Kumar Thakur | MBA — Finance & Business Analytics</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<!-- Structured Data for Search Engines & Automated Recruiter Parsers -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Sidharth Kumar Thakur",
+  "jobTitle": "MBA Candidate — Finance & Business Analytics",
+  "email": "mailto:ksidharth701@gmail.com",
+  "sameAs": [
+    "https://www.linkedin.com/in/sidharth-thakur-683933283/"
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Phagwara",
+    "addressRegion": "Punjab",
+    "addressCountry": "IN"
+  },
+  "alumniOf": [
+    {
+      "@type": "CollegeOrUniversity",
+      "name": "Lovely Professional University"
+    },
+    {
+      "@type": "CollegeOrUniversity",
+      "name": "Marwari College, Ranchi"
+    }
+  ],
+  "knowsAbout": [
+    "Corporate Finance",
+    "Financial Analysis",
+    "Business Analytics",
+    "Data Analytics",
+    "Power BI",
+    "Microsoft Excel",
+    "Microsoft 365 Copilot",
+    "CRM Systems",
+    "Prompt Engineering",
+    "Agentic AI"
+  ]
+}
+</script>
+
+<style>
+:root {
+    --navy: #0f2137;
+    --navy-light: #173452;
+    --accent: #0ea5a8;
+    --accent-dark: #0b7d80;
+    --bg: #f6f8fb;
+    --surface: #ffffff;
+    --border: #e2e8f0;
+    --text: #1e293b;
+    --muted: #475569;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', Arial, Helvetica, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Header */
+header {
+    background: rgba(15, 33, 55, 0.96);
+    backdrop-filter: blur(8px);
+    color: #ffffff;
+    padding: 16px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.logo {
+    font-size: 17px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+}
+
+nav a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-size: 13.5px;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+nav a:hover {
+    color: #5eead4;
+}
+
+/* ATS Print Header (Hidden on screen, shown only when printing/saving ATS PDF) */
+.ats-print-header {
+    display: none;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(135deg, #0f2137 0%, #163b5c 60%, #145a6e 100%);
+    color: #ffffff;
+    padding: 80px 8%;
+}
+
+.hero-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 48px;
+}
+
+.hero-content {
+    max-width: 660px;
+}
+
+.badge {
+    display: inline-block;
+    color: #99f6e4;
+    background: rgba(14, 165, 168, 0.14);
+    border: 1px solid rgba(94, 234, 212, 0.35);
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-size: clamp(32px, 4.5vw, 48px);
+    font-weight: 800;
+    line-height: 1.15;
+    margin-bottom: 16px;
+    letter-spacing: -0.5px;
+}
+
+.hero h1 span {
+    color: #5eead4;
+}
+
+.hero p {
+    color: #dbeafe;
+    font-size: 15.5px;
+    max-width: 600px;
+}
+
+.hero-contact-strip {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-top: 20px;
+    font-size: 13px;
+    color: #cbd5e1;
+}
+
+.hero-contact-strip a {
+    color: #99f6e4;
+    text-decoration: none;
+}
+
+.hero-contact-strip a:hover {
+    text-decoration: underline;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 28px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 12px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 13.5px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    transition: transform 0.18s ease, background 0.18s ease, border-color 0.18s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+.btn-primary {
+    background: #5eead4;
+    color: #0f2137;
+}
+
+.btn-primary:hover {
+    background: #99f6e4;
+}
+
+.btn-secondary {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    color: #ffffff;
+}
+
+.btn-secondary:hover {
+    border-color: #5eead4;
+    color: #5eead4;
+}
+
+.profile-photo {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    border: 4px solid #5eead4;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.28);
+    background: #e2e8f0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--navy);
+    font-size: 52px;
+    font-weight: 800;
+    flex-shrink: 0;
+    overflow: hidden;
+}
+
+.profile-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+}
+
+/* Main Content Layout */
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px 24px 70px;
+}
+
+.section {
+    padding-top: 56px;
+    scroll-margin-top: 72px;
+}
+
+.section-heading {
+    margin-bottom: 24px;
+    border-bottom: 2px solid var(--border);
+    padding-bottom: 12px;
+}
+
+.section-heading small {
+    color: var(--accent-dark);
+    font-weight: 700;
+    letter-spacing: 1.8px;
+    font-size: 11px;
+    text-transform: uppercase;
+    display: block;
+}
+
+.section-heading h2 {
+    color: var(--navy);
+    font-size: 26px;
+    font-weight: 800;
+    margin-top: 4px;
+    letter-spacing: -0.3px;
+}
+
+/* Cards & Boxes */
+.surface-box {
+    background: var(--surface);
+    border-radius: 12px;
+    padding: 28px 30px;
+    border: 1px solid var(--border);
+    box-shadow: 0 4px 16px rgba(15, 33, 55, 0.04);
+}
+
+.surface-box p {
+    font-size: 14.5px;
+    color: var(--muted);
+}
+
+.surface-box p + p {
+    margin-top: 14px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-top: 22px;
+}
+
+.stat {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-top: 3px solid var(--accent);
+    border-radius: 10px;
+    text-align: center;
+    padding: 20px 14px;
+}
+
+.stat strong {
+    display: block;
+    color: var(--navy);
+    font-size: 26px;
+    font-weight: 800;
+}
+
+.stat span {
+    color: var(--muted);
+    font-size: 12.5px;
+    font-weight: 500;
+}
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: var(--surface);
+    border-radius: 12px;
+    padding: 26px;
+    border: 1px solid var(--border);
+    box-shadow: 0 4px 14px rgba(15, 33, 55, 0.035);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(15, 33, 55, 0.07);
+}
+
+.card .meta {
+    color: var(--accent-dark);
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+.card h3 {
+    color: var(--navy);
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.card .institution {
+    color: var(--muted);
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+ul.details {
+    padding-left: 18px;
+    color: var(--muted);
+    font-size: 13.5px;
+}
+
+ul.details li {
+    margin-bottom: 6px;
+}
+
+/* Skills Section */
+.skill-group + .skill-group {
+    margin-top: 22px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+}
+
+.skill-group h3 {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--navy);
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    margin-bottom: 12px;
+}
+
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    list-style: none;
+}
+
+.skill-pill {
+    background: #eef6f8;
+    color: #0f3d4c;
+    border: 1px solid #cce7ec;
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Certifications */
+.cert-card {
+    border-left: 4px solid var(--accent);
+}
+
+.cert-link {
+    display: inline-block;
+    margin-top: 14px;
+    color: var(--accent-dark);
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.cert-link:hover {
+    text-decoration: underline;
+}
+
+/* Contact Section */
+.contact-box {
+    background: var(--navy);
+    color: #ffffff;
+    padding: 36px;
+    border-radius: 12px;
+}
+
+.contact-box h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.contact-box p {
+    color: #cbd5e1;
+    font-size: 14.5px;
+    max-width: 650px;
+}
+
+.contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin-top: 22px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.contact-links a,
+.contact-links span {
+    color: #99f6e4;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.contact-links a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    background: #0a1626;
+    color: #94a3b8;
+    text-align: center;
+    padding: 24px;
+    font-size: 12.5px;
+}
+
+/* Responsive Mobile Layout */
+@media (max-width: 780px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+        padding: 14px 5%;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 14px;
+    }
+
+    .hero {
+        padding: 50px 6%;
+    }
+
+    .hero-inner {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 28px;
+    }
+
+    .hero-contact-strip,
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .profile-photo {
+        width: 170px;
+        height: 170px;
+    }
+
+    .grid-2,
+    .stats {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =========================================================
+   ATS-OPTIMIZED PRINT / PDF RESUME STYLESHEET
+   Produces a single-column, plain-text-safe ATS PDF
+   ========================================================= */
+@media print {
+    @page {
+        margin: 0.6in;
+        size: A4;
+    }
+
+    body {
+        background: #ffffff !important;
+        color: #000000 !important;
+        font-family: Arial, Helvetica, sans-serif !important;
+        font-size: 10.5pt !important;
+        line-height: 1.45 !important;
+    }
+
+    header,
+    .hero,
+    .stats,
+    .cert-link,
+    .contact-section,
+    footer {
+        display: none !important;
+    }
+
+    .ats-print-header {
+        display: block !important;
+        border-bottom: 1.5pt solid #000000;
+        padding-bottom: 10pt;
+        margin-bottom: 14pt;
+    }
+
+    .ats-print-header h1 {
+        font-size: 18pt;
+        font-weight: 700;
+        color: #000000;
+        margin-bottom: 3pt;
+    }
+
+    .ats-print-header .ats-title {
+        font-size: 11pt;
+        font-weight: 600;
+        margin-bottom: 4pt;
+    }
+
+    .ats-print-header .ats-contact {
+        font-size: 9.5pt;
+        color: #000000;
+    }
+
+    main {
+        max-width: 100% !important;
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+
+    .section {
+        padding-top: 12pt !important;
+        page-break-inside: avoid;
+    }
+
+    .section-heading {
+        margin-bottom: 8pt !important;
+        padding-bottom: 3pt !important;
+        border-bottom: 1pt solid #000000 !important;
+    }
+
+    .section-heading small {
+        display: none !important;
+    }
+
+    .section-heading h2 {
+        font-size: 12pt !important;
+        text-transform: uppercase !important;
+        color: #000000 !important;
+        letter-spacing: 0.5pt !important;
+    }
+
+    .grid-2 {
+        display: block !important;
+    }
+
+    .surface-box,
+    .card,
+    .cert-card {
+        background: transparent !important;
+        border: none !important;
+        box-shadow: none !important;
+        padding: 0 !important;
+        margin-bottom: 10pt !important;
+    }
+
+    .card .meta {
+        color: #000000 !important;
+        font-size: 9.5pt !important;
+        margin-bottom: 2pt !important;
+    }
+
+    .card h3 {
+        font-size: 11pt !important;
+        color: #000000 !important;
+    }
+
+    .card .institution,
+    .surface-box p,
+    ul.details {
+        color: #000000 !important;
+        font-size: 10pt !important;
+    }
+
+    .skill-group + .skill-group {
+        margin-top: 8pt !important;
+        padding-top: 0 !important;
+        border-top: none !important;
+    }
+
+    .skill-group h3 {
+        font-size: 10pt !important;
+        color: #000000 !important;
+        margin-bottom: 3pt !important;
+    }
+
+    .skills-list {
+        display: block !important;
+    }
+
+    .skill-pill {
+        display: inline !important;
+        background: transparent !important;
+        border: none !important;
+        padding: 0 !important;
+        color: #000000 !important;
+        font-weight: 400 !important;
+        font-size: 10pt !important;
+    }
+
+    .skill-pill::after {
+        content: " • ";
+    }
+
+    .skill-pill:last-child::after {
+        content: "";
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Single-Column ATS Header (Appears automatically when saving as PDF) -->
+<div class="ats-print-header">
+    <h1>SIDHARTH KUMAR THAKUR</h1>
+    <div class="ats-title">MBA Candidate — Finance &amp; Business Analytics</div>
+    <div class="ats-contact">
+        Phagwara, Punjab, India | ksidharth701@gmail.com | linkedin.com/in/sidharth-thakur-683933283
+    </div>
+</div>
+
+<header>
+    <a href="#" class="logo">SIDHARTH THAKUR</a>
+    <nav aria-label="Primary Navigation">
+        <a href="#summary">Summary</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-inner">
+        <div class="hero-content">
+            <span class="badge">MBA Candidate | Finance &amp; Business Analytics</span>
+            <h1>Hello, I'm <span>Sidharth Kumar Thakur</span></h1>
+            <p>
+                MBA candidate specialising in Business Analytics and Finance at Lovely Professional University,
+                combining corporate finance principles, data analytics, and applied AI tools to support
+                data-driven business decisions.
+            </p>
+
+            <div class="hero-contact-strip">
+                <span>Phagwara, Punjab, India</span>
+                <span>•</span>
+                <a href="mailto:ksidharth701@gmail.com">ksidharth701@gmail.com</a>
+                <span>•</span>
+                <a href="https://www.linkedin.com/in/sidharth-thakur-683933283/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+
+            <div class="hero-buttons">
+                <button type="button" class="btn btn-primary" onclick="window.print()">Download ATS Resume (PDF)</button>
+                <a class="btn btn-secondary" href="#contact">Contact Me</a>
+            </div>
+        </div>
+
+        <div class="profile-photo">
+            <img src="profile.jpg" alt="Portrait of Sidharth Kumar Thakur"
+                 onerror="this.style.display='none'; this.parentElement.textContent='SKT';">
+        </div>
+    </div>
+</section>
+
+<main>
+
+    <!-- Professional Summary -->
+    <section id="summary" class="section">
+        <div class="section-heading">
+            <small>Profile Overview</small>
+            <h2>Professional Summary</h2>
+        </div>
+
+        <div class="surface-box">
+            <p>
+                MBA candidate at Lovely Professional University pursuing a dual specialisation in
+                <strong>Business Analytics</strong> and <strong>Finance</strong> (currently in Module 2),
+                with a Bachelor of Business Administration (7.0 CGPA) from Marwari College, Ranchi (2026).
+            </p>
+            <p>
+                Equipped with foundational training in corporate finance, financial analysis, business projections,
+                Environmental, Social, and Governance (ESG) principles, Power BI, Microsoft Excel, and generative
+                and agentic AI workflows. Seeking opportunities in Finance and Business Analytics to apply
+                analytical rigour and financial understanding to organisational challenges.
+            </p>
+        </div>
+
+        <div class="stats">
+            <div class="stat">
+                <strong>7.0</strong>
+                <span>BBA CGPA</span>
+            </div>
+            <div class="stat">
+                <strong>2</strong>
+                <span>MBA Specialisations</span>
+            </div>
+            <div class="stat">
+                <strong>18</strong>
+                <span>Completed Courses &amp; Modules</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="section">
+        <div class="section-heading">
+            <small>Academic Background</small>
+            <h2>Education</h2>
+        </div>
+
+        <div class="grid-2">
+            <article class="card">
+                <div class="meta">Pursuing | Module 2</div>
+                <h3>Master of Business Administration (MBA)</h3>
+                <div class="institution">Lovely Professional University — Phagwara, Punjab, India</div>
+                <ul class="details">
+                    <li>Dual Specialisation: Business Analytics and Finance</li>
+                    <li>Current Academic Stage: Module 2</li>
+                </ul>
+            </article>
+
+            <article class="card">
+                <div class="meta">Completed | 2026</div>
+                <h3>Bachelor of Business Administration (BBA)</h3>
+                <div class="institution">Marwari College — Ranchi, Jharkhand, India</div>
+                <ul class="details">
+                    <li>Completion Year: 2026</li>
+                    <li>Academic Performance: 7.0 CGPA</li>
+                </ul>
+            </article>
+        </div>
+    </section>
+
+    <!-- Technical Skills & Tools (Professional Skills Removed) -->
+    <section id="skills" class="section">
+        <div class="section-heading">
+            <small>Capabilities</small>
+            <h2>Technical Skills &amp; Tools</h2>
+        </div>
+
+        <div class="surface-box">
+            <div class="skill-group">
+                <h3>Core Technical Tools</h3>
+                <ul class="skills-list">
+                    <li class="skill-pill">Microsoft Excel – Basic Data Entry</li>
+                    <li class="skill-pill">Excel Charts</li>
+                    <li class="skill-pill">CRM Systems</li>
+                </ul>
+            </div>
+
+            <div class="skill-group">
+                <h3>Coursework &amp; Certification Domains</h3>
+                <ul class="skills-list">
+                    <li class="skill-pill">Power BI</li>
+                    <li class="skill-pill">Microsoft 365 Copilot</li>
+                    <li class="skill-pill">Financial Analysis &amp; Business Projections</li>
+                    <li class="skill-pill">Corporate Finance &amp; ESG</li>
+                    <li class="skill-pill">Data Analytics</li>
+                    <li class="skill-pill">AI in Spreadsheets</li>
+                    <li class="skill-pill">Prompt Engineering</li>
+                    <li class="skill-pill">Agentic AI</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications -->
+    <section id="certifications" class="section">
+        <div class="section-heading">
+            <small>Continuous Learning</small>
+            <h2>Certifications</h2>
+        </div>
+
+        <div class="grid-2">
+            <article class="card cert-card">
+                <div class="meta">EY (Ernst &amp; Young) | Completed</div>
+                <h3>EY AI Course</h3>
+                <div class="institution">9 Completed Modules</div>
+                <ul class="details">
+                    <li>AI Literacy Essentials</li>
+                    <li>AI for Productivity</li>
+                    <li>Prompt Engineering for Study and Work</li>
+                    <li>AI in Spreadsheets</li>
+                    <li>AI in Creativity</li>
+                    <li>AI Powered Cybersecurity</li>
+                    <li>Design Thinking &amp; UX/UI Fundamentals</li>
+                    <li>Information &amp; Media Literacy</li>
+                    <li>Agentic AI</li>
+                </ul>
+            </article>
+
+            <article class="card cert-card">
+                <div class="meta">LinkedIn Learning | Completed</div>
+                <h3>Finance, Data Analytics &amp; AI Certifications</h3>
+                <div class="institution">9 Completed Courses</div>
+                <ul class="details">
+                    <li>Financial Analysis: Making Business Projections</li>
+                    <li>AI in the Flow of Data Analysis</li>
+                    <li>Power BI Essential Learning</li>
+                    <li>Learning Data Analytics Foundations</li>
+                    <li>Corporate Finance: Environmental, Social, and Governance (ESG)</li>
+                    <li>Corporate Finance Foundations</li>
+                    <li>Microsoft 365 Copilot Quick Tips</li>
+                    <li>Data Analytics for Business Professionals</li>
+                    <li>Financial Basics Everyone Should Know</li>
+                </ul>
+                <a class="cert-link" href="https://www.linkedin.com/in/sidharth-thakur-683933283/" target="_blank" rel="noopener noreferrer">
+                    View Credentials on LinkedIn →
+                </a>
+            </article>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section contact-section">
+        <div class="contact-box">
+            <h2>Let's Connect</h2>
+            <p>
+                Open to internships, academic collaborations, and career opportunities in
+                Finance and Business Analytics.
+            </p>
+            <div class="contact-links">
+                <a href="mailto:ksidharth701@gmail.com">Email: ksidharth701@gmail.com</a>
+                <a href="https://www.linkedin.com/in/sidharth-thakur-683933283/" target="_blank" rel="noopener noreferrer">
+                    LinkedIn: linkedin.com/in/sidharth-thakur-683933283
+                </a>
+                <span>Location: Phagwara, Punjab, India</span>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Sidharth Kumar Thakur | Finance &amp; Business Analytics Portfolio</p>
+</footer>
+
+</body>
+</html>
